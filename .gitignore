@@ -1,0 +1,50 @@
+# Node.js
+node_modules
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.npmrc
+.yarn/
+.yarnrc
+
+# npm package manager cache
+.npm/
+
+# Logs
+logs
+*.log
+
+# Build artifacts
+dist
+build
+.parcel-cache
+.cache/
+
+# IDE files
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.development
+.env.production
+.env.local
+.env.test
+.env.staging
+
+# My custom log files from the script
+*.log
+
