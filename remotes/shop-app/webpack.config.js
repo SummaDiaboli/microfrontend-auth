@@ -6,8 +6,10 @@ module.exports = {
   mode: 'development',
   entry: './src/index.js',
   devServer: {
-    static: path.join(__dirname, 'dist'),
-    port: 3002, // Port for shop-app
+    static: {
+      directory: path.join(__dirname, 'dist'),
+    },
+    port: 3002,  // Port for shop-app
   },
   module: {
     rules: [
@@ -18,6 +20,10 @@ module.exports = {
         options: {
           presets: ['@babel/preset-react'],
         },
+      },
+      {
+        test: /\.css$/,
+        use: ['style-loader', 'css-loader'],
       },
     ],
   },
@@ -34,4 +40,7 @@ module.exports = {
       template: './public/index.html',
     }),
   ],
+  output: {
+    publicPath: 'auto',
+  },
 };
