@@ -4,6 +4,10 @@ This project is a testbed created to analyze and compare three different authent
 
 This repository was developed for the research paper: *"Comparative Analysis of Zero Trust Authentication Patterns in Micro-Frontend Architectures"*.
 
+## Project Overview
+
+All frontend applications (the remote micro-frontends and the shell hosts) have been styled using **Tailwind CSS** and include more substantial content to facilitate performance testing.
+
 ## Project Structure
 
 The project is organized into several independent applications that work together to form the experiments:
@@ -23,7 +27,7 @@ The project is organized into several independent applications that work togethe
 
 ### Step 1: Install All Dependencies
 
-A helper script has been created to install the `npm` dependencies for all 8 sub-projects.
+A helper script has been created to install the `npm` dependencies for all 8 sub-projects. 
 
 From the `microfrontend-auth-project` directory, run:
 
